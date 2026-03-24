@@ -53,7 +53,7 @@ def size_check(path):
 
 path = input("\nEnter the full file path or \npress # to learn how to find it: ")
 if path == "#":
-    os.system("clear")
+    os.system("cls")
 
     print(
         "\nStep 1. Open file explorer and locate the folder you would like to rename\n        If you already have the folder on the desktop, simply open the folder")
@@ -65,7 +65,7 @@ if path == "#":
         "\nImportant note: This program was written for windows\n                and will not run on any Unix OS\n\n")
     path = input("\nPlease paste the path here: ").lower()
 
-os.system("clear")
+os.system("cls")
 checkSubs = input("\nCheck Subdirectories? yes/no: ").lower()
 if checkSubs == "yes":
     checkSubs = True
@@ -80,7 +80,7 @@ while checkSubs != True and checkSubs != False:
     else:
         checkSubs = input("\nPlease choose yes or no: ").lower()
 
-os.system("clear")
+os.system("cls")
 files = size_check(path)
 
 print()
